@@ -6,7 +6,7 @@ build-backend = "hatchling.build"
 name = "unified-memory-pool"
 version = "0.1.0"
 description = "Unified Memory Pool for Multi-Agent AI Systems"
-requires-python = ">=3.11"
+requires-python = ">=3.10"
 dependencies = [
     "fastapi>=0.115.0",
     "uvicorn[standard]>=0.32.0",
@@ -30,6 +30,9 @@ dev = [
 
 [project.scripts]
 ump = "ump.cli.main:app"
+
+[tool.hatch.build.targets.wheel]
+packages = ["ump"]
 
 [tool.ruff]
 target-version = "py311"

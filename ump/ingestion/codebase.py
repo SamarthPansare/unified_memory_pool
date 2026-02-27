@@ -48,7 +48,7 @@ _FRAMEWORK_SIGNALS: list[tuple[str, str, str]] = [
     ("Cargo.toml", r"actix-web", "Actix Web"),
     ("Cargo.toml", r"axum", "Axum"),
     ("Cargo.toml", r"rocket", "Rocket"),
-)
+]
 
 _CONFIG_FILES = [
     ".env.example",
